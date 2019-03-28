@@ -143,6 +143,8 @@ CONDITIONALS: POSITIONING
 
 CONDITIONALS: OTHER   
 
+* `when at 100% HP`   
+
 * `when hitcount is 00 or more`   
       _notes:_ Game uses "at 00 hits"   
 

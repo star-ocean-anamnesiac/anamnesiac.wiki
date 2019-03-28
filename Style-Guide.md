@@ -2,4 +2,4 @@ There be dragons here.
 
 We use:
 
-* `Elemental Damage`
+* `Elemental damage dealt`

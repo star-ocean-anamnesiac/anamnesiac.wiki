@@ -3,7 +3,7 @@ There be dragons here.
 **WIP!!!** Working on organization, in particular. Please don't hesitate to make suggestions for improvement!
 
 
-# To discuss and resolve:
+### To discuss and resolve:
 
 **Sentence case vs. title case / German-style sentence case**
    _Example of sentence case:_ The cow jumped over the moon

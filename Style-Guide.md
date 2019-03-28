@@ -62,7 +62,7 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 
 * `Multiple target damage`   
       _meta:_ Multiple Target Damage   
-      _notes:_ Game often uses "Damage dealt to "   
+      _notes:_ Game uses "Damage dealt +00% when attack hits multiple enemies"   
 * `Single target damage`   
       _meta:_ Single Target Damage   
       _notes:_ Game uses "Damage dealt to a single enemy" or sometimes "Single-target damage"   

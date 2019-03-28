@@ -46,10 +46,10 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 * `ATK` `INT` `DEF` `HP` `HIT` `GRD`   
       _meta:_ ATK, INT, DEF, HP, HIT, GRD
 
-* `ATK damage dealt`  `INT damage dealt`   
-      _meta:_ ATK Damage, INT Damage
-* `ATK damage taken`  `INT damage taken   
-      _meta:_ ATK Damage Taken Reduction, INT Damage Taken Reduction   
+* `ATK damage dealt`   
+      _meta:_ ATK Damage
+* `ATK damage taken`   
+      _meta:_ ATK Damage Taken Reduction   
 * `Damage dealt`   
       _meta:_ Damage
 * `Elemental damage dealt`   

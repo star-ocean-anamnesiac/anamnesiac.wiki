@@ -41,114 +41,115 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 
 
 
-We use:
+### WE USE:
 
-* `ATK` `INT` `DEF` `HP` `HIT` `GRD`
-      Meta: ATK, INT, DEF, HP, HIT, GRD
+* `ATK` `INT` `DEF` `HP` `HIT` `GRD`   
+      _meta:_ ATK, INT, DEF, HP, HIT, GRD
 
-* `ATK damage dealt`  `INT damage dealt`
-      Meta: ATK Damage, INT Damage
-* `ATK damage taken`  `INT damage taken
-      Meta: ATK Damage Taken Reduction, INT Damage Taken Reduction
-* `Damage dealt`
-      Meta: Damage
-* `Elemental damage dealt`
-      Notes: Game uses "All element damage dealt" or "All elemental damage dealt"
-* `Fire damage dealt`
-* `Dark damage dealt`
-* `Ice damage dealt`
-* `Light damage dealt`
-* `Lightning damage dealt`
+* `ATK damage dealt`  `INT damage dealt`   
+      _meta:_ ATK Damage, INT Damage
+* `ATK damage taken`  `INT damage taken   
+      _meta:_ ATK Damage Taken Reduction, INT Damage Taken Reduction   
+* `Damage dealt`   
+      _meta:_ Damage
+* `Elemental damage dealt`   
+      _notes:_ Game uses "All element damage dealt" or "All elemental damage dealt"
+* `Fire damage dealt`   
+* `Dark damage dealt`   
+* `Ice damage dealt`   
+* `Light damage dealt`   
+* `Lightning damage dealt`   
 
-* Multiple target damage
-      Meta: Multiple Target Damage
-      Notes: Game often uses "Damage dealt to 
-* Single target damage
-      Meta: Single Target Damage
-      Notes: Game uses "Damage dealt to a single enemy" or sometimes "Single-target damage"
+* `Multiple target damage`   
+      _meta:_ Multiple Target Damage   
+      _notes:_ Game often uses "Damage dealt to "   
+* `Single target damage`   
+      _meta:_ Single Target Damage   
+      _notes:_ Game uses "Damage dealt to a single enemy" or sometimes "Single-target damage"   
 
-* `AP cost`
-      Meta: AP Cost Reduction
-      Notes: Game sometimes uses "AP consumption"
-* `AP recovery`
-      Meta: AP Recovery
-      Notes: Game uses 'AP recovery speed'
-* `Normal attack AP recovery`
-      Meta: AP Recovery From Normal Attacks
-* `Evasion AP cost`
-      Notes: Game often uses "Agility AP consumption"
+* `AP cost`   
+      _meta:_ AP Cost Reduction   
+      _notes:_ Game sometimes uses "AP consumption"   
+* `AP recovery`   
+      _meta:_ AP Recovery   
+      _notes:_ Game uses 'AP recovery speed'   
+* `Normal attack AP recovery`   
+      _meta:_ AP Recovery From Normal Attacks   
+* `Evasion AP cost`   
+      _notes:_ Game often uses "Agility AP consumption"   
 
-* `Symbology cast time`
-      Meta: Cast Time Reduction _need to add Mavelle's cast time increase_
-      Notes: Game uses "Symbol invoking time"
+* `Symbology cast time`   
+      _meta:_ Cast Time Reduction _need to add Mavelle's cast time increase_   
+      _notes:_ Game uses "Symbol invoking time"   
 
-* `Critical hit chance`
-      Meta: Crit Rate
-* `Critical damage`
-      Meta: Critical
-      Notes: Games uses `Critical hit damage dealt`
-
-
-* `Absorbs 00% of damage dealt by normal attacks as HP`
-      Notes: Also known as "lifesteal"
-
-* `Recovers +00% HP`
-* `Recovers +00% HP every 00 seconds 
-* `Recovers +00% HP every 00 second(s) during charge assault standby
+* `Critical hit chance`   
+      _meta:_ Crit Rate   
+* `Critical damage`   
+      _meta:_ Crit Damage
+      _notes:_ Games uses `Critical hit damage dealt`   
 
 
-* `No flinching when taking damage of 00% HP or less`
-      Notes: Also known as "anti-flinch" or "super armor"
+* `Absorbs 00% of damage dealt by normal attacks as HP`   
+      _notes:_ Also known as "lifesteal"   
 
-* `00% chance of surviving a lethal attack at 00% HP or more`
-      Notes: Also known as "guts"
-
-
-* `Movement rate`?
-
-* `Evasion rate` ?
-* `Evasion distance` ?
-
-* `Evasion possible during air attacks`
-      Notes: Also known as "air dodge"
-
-* `Nullifies critical damage penalty during charge assault'
-
-* `Nullifies Rush Gauge Reduction Fields`
-* `Nullifies Movement Rate Reduction Fields`
-
-* `Rush combo damage`
-* `Rush gauge quota`
-
-* `Attacks have 00% chance to inflict curse/freeze/paralysis/poison/silence`
-      Meta: Curse Attack Chance, Freeze Attack Chance, etc.
-
-* `Repel`
-* `Taunt`
+* `Recovers +00% HP`   
+* `Recovers +00% HP every 00 seconds`   
+* `Recovers +00% HP every 00 second(s) during charge assault standby`   
 
 
+* `No flinching when taking damage of 00% HP or less`   
+      _notes:_ Also known as "anti-flinch" or "super armor"   
 
-CONDITIONALS: POSITIONING
-
-* `at short range`
-      buffCondition: Short Range
-* `at long range`
-      buffCondition: Long Range
-* `when behind target
-      buffCondition: Behind Target
-* `when in front of target`
-      buffCondition: In Front of Target
+* `00% chance of surviving a lethal attack at 00% HP or more`   
+      _notes:_ Also known as "guts"   
 
 
-CONDITIONALS: OTHER
+* `Movement rate`?   
 
-* `when hitcount is 00 or more`
-      Notes: Game uses "at 00 hits"
+* `Evasion rate` ?   
+* `Evasion distance` ?   
 
-* `when skill chain is 3 or more`
-      Notes: Game uses "during 00 skill chain or more" and "during 00 skill combos or more"
+* `Evasion possible during air attacks`   
+      _notes:_ Also known as "air dodge"   
 
-* `when targeted by enemy`
-      Meta: When Holding Aggro
-* `when not targeted by enemy`
-      Meta: When Not Holding Aggro
+* `Nullifies critical damage penalty during charge assault`   
+
+* `Nullifies Rush Gauge Reduction Fields`   
+* `Nullifies Movement Rate Reduction Fields`   
+
+* `Rush combo damage`   
+* `Rush gauge quota`   
+
+* `Attacks have 00% chance to inflict curse/freeze/paralysis/poison/silence`   
+      _meta:_ Curse Attack Chance, Freeze Attack Chance, etc.   
+
+* `Repel`   
+* `Taunt`   
+* `Hitcount timer +00 second(s)`   
+_notes:_ Game uses "Hit counter"   
+
+
+CONDITIONALS: POSITIONING   
+
+* `at short range`   
+      _buffCondition:_ Short Range   
+* `at long range`   
+      _buffCondition:_ Long Range
+* `when behind target`   
+      _buffCondition:_ Behind Target   
+* `when in front of target`   
+      _buffCondition:_ In Front of Target   
+
+
+CONDITIONALS: OTHER   
+
+* `when hitcount is 00 or more`   
+      _notes:_ Game uses "at 00 hits"   
+
+* `when skill chain is 3 or more`   
+      _notes:_ Game uses "during 00 skill chain or more" and "during 00 skill combos or more"   
+
+* `when targeted by enemy`   
+      _meta:_ When Holding Aggro   
+* `when not targeted by enemy`   
+      _meta:_ When Not Holding Aggro   

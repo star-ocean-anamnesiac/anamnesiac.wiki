@@ -2,35 +2,34 @@ There be dragons here.
 
 **WIP!!!** Working on organization, in particular. Please don't hesitate to make suggestions for improvement!
 
+***
 
-To discuss and resolve:
+### To discuss and resolve:
 
-**Sentence case vs. title case / German-style sentence case**
-   _Example of sentence case:_  The cow jumped over the moon
-      (Only the first word capitalized, with exceptions for proper nouns, e.g. character/attack names, acronyms)
+**Sentence case vs. title case / German-style sentence case**    
 
-   _Example of title case:_  The Cow Jumped Over the Moon
-      (All significant words capitalized)
+> _Sentence case:_ The cow jumped over the moon (only the first word capitalized, with exceptions for proper nouns, e.g. character/attack names, acronyms)
 
-   _Example of German-style sentence case:_  The Cow jumped over the Moon
-      (All nouns are capitalized)
+> _Title case:_  The Cow Jumped Over the Moon (all significant words capitalized)
 
-
-   Alnilam is strongly for sentence case because she feels it 1) has a cleaner look; 2) is easier to read; 3) is easier to use and keep consistent, especially for new contributors; but she is open to discussion.
+> _German-style sentence case:_  The Cow jumped over the Moon (all nouns are capitalized)
 
 
+`Alnilam` is strongly for sentence case because she feels it 1) has a cleaner look; 2) is easier to read; 3) is easier to use and keep consistent, especially for new contributors; but she is open to discussion.   
 
-**"Critical hit chance" vs. "Critical rate"**
-   Notes: Game uses 'Critical hit chance'
+   
 
-**"Stun chance" vs. "Stun rate"**
+**"Critical hit chance" vs. "Critical rate"**   
+Notes: Game uses 'Critical hit chance'   
 
-**"silence" vs. "seal" **
+**"Stun chance" vs. "Stun rate"**   
+
+**"silence" vs. "seal"**   
 
 
 ***
 
-In order to minimize confusion, this style guide generally (but not always) follows in-game descriptions and conventions. 
+For simplicity and in order to minimize confusion, this style guide generally (but not always) follows in-game descriptions and conventions.
 
 * Primary stats are abbreviated as in-game: ATK, INT, DEF, HP, HIT, GRD
 

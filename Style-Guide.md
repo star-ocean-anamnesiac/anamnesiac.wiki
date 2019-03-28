@@ -6,10 +6,13 @@ There be dragons here.
 ### To discuss and resolve:
 
 **Sentence case vs. title case / German-style sentence case**
+
    _Example of sentence case:_ The cow jumped over the moon
       (Only the first word capitalized, with exceptions for proper nouns, e.g. character/attack names, acronyms)
+
    _Example of title case:_ The Cow Jumped Over the Moon
       (All significant words capitalized)
+
    _Example of German-style sentence case:_ The Cow jumped over the Moon
       (All nouns are capitalized)
 

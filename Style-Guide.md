@@ -122,6 +122,7 @@ _meta:_ INT -> ATK, ATK -> INT
 
 * `Absorbs 00% of damage dealt by normal attacks as HP`   
       _notes:_ Also known as "lifesteal"   
+* `Absorbs 00% of damage dealt by skills as HP`  
 
 * `Recovers +00% HP`   
 * `Recovers +00% HP every 00 seconds`   

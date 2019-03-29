@@ -97,7 +97,7 @@ _meta:_ INT -> ATK, ATK -> INT
       _notes:_ Game uses "Damage dealt to a single enemy" or "Single-target damage"   
 
 * `Additional hit that deals 00% more damage during normal attacks`
-* `Additional hit that deals 00% damage when using skills'   
+* `Additional hit that deals 00% more damage when using skills`   
 
 * `AP cost`   
       _meta:_ AP Cost Reduction, AP Cost Increase   
@@ -165,8 +165,9 @@ _meta:_ INT -> ATK, ATK -> INT
 * `Hitcount timer +00 second(s)`   
 _notes:_ Game uses "Hit counter"   
 
+* `Cancel bonus starts at 150% when using charge assault`
 
-##### CONDITIONALS: POSITIONING   
+##### CONDITIONALS 
 
 * `at short range`   
       _buffCondition:_ Short Range   
@@ -176,9 +177,6 @@ _notes:_ Game uses "Hit counter"
       _buffCondition:_ Behind Target   
 * `when in front of target`   
       _buffCondition:_ In Front of Target   
-
-
-##### CONDITIONALS: OTHER   
 
 * `when at 100% HP`   
 

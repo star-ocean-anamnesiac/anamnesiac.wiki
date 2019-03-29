@@ -122,6 +122,7 @@ _meta:_ INT -> ATK, ATK -> INT
 
 * `Stun rate`   
       _meta:_ Stun Rate   
+      _notes:_ Game uses "+00% chance of causing stun"
 
 * `Critical hit chance`   
       _meta:_ Crit Rate   

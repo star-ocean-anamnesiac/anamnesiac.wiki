@@ -106,8 +106,8 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 * `Critical hit chance`   
       _meta:_ Crit Rate   
 * `Critical damage`   
-      _meta:_ Crit Damage
-      _notes:_ Games uses `Critical hit damage dealt`   
+      _meta:_ Crit Damage   
+      _notes:_ Games uses "Critical hit damage dealt"   
 
 
 * `Absorbs 00% of damage dealt by normal attacks as HP`   

@@ -39,7 +39,7 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 
 * Other buffs and parameters are written out:   
 >>> Single target damage   
->>> Stun chance   
+>>> Stun rate   
 
 * The stat/buff is written first, then number:   
 >>> ATK +25%   
@@ -57,10 +57,12 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 * `[PRIMARY STAT]* +00%`   
 *`ATK` `INT` `DEF` `HP` `HIT` `GRD`   
       _meta:_ ATK, INT, DEF, HP, HIT, GRD   
-* `[PRIMARY STAT]* -00%`   
+* `[PRIMARY STAT]* -00%`    
 *`ATK` `INT` `DEF` `HIT` `GRD`   
       _meta:_ ATK Reduction, INT Reduction, DEF Reduction, HIT Reduction, GRD Reduction   
       _meta:_ Enemy ATK Reduction, Enemy INT Reduction, Enemy DEF Reduction, Enemy HIT Reduction, Enemy GRD Reduction         
+* `ATK -00% inflicted by [SKILL]`
+      _meta:_ Enemy ATK Reduction, Enemy INT Reduction, Enemy DEF Reduction, Enemy HIT Reduction, Enemy GRD Reduction 
 
 * `Converts 00% of INT to ATK` `Converts 00% of ATK to INT`   
 _meta:_ INT -> ATK, ATK -> INT   
@@ -74,6 +76,8 @@ _meta:_ INT -> ATK, ATK -> INT
       _meta:_ Damage   
 * `Damage taken`   
       _meta:_ Damage Taken Reduction   
+      _meta:_ Enemy Damage Taken   
+* `Damage taken +00% inflicted by [SKILL]`   
       _meta:_ Enemy Damage Taken   
 
 * `Elemental damage dealt`   
@@ -115,6 +119,9 @@ _meta:_ INT -> ATK, ATK -> INT
 * `Symbology cast time`   
       _meta:_ Cast Time Reduction    
       _notes:_ Game uses "Symbol invoking time"   
+
+* `Stun rate`   
+      _meta:_ Stun Rate   
 
 * `Critical hit chance`   
       _meta:_ Crit Rate   

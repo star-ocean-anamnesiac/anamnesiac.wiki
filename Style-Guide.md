@@ -96,7 +96,8 @@ _meta:_ INT -> ATK, ATK -> INT
       _meta:_ Single Target Damage   
       _notes:_ Game uses "Damage dealt to a single enemy" or "Single-target damage"   
 
-* `Additional hit that deals 00% more damage during normal attacks`   
+* `Additional hit that deals 00% more damage during normal attacks`
+* `Additional hit that deals 00% damage when using skills'   
 
 * `AP cost`   
       _meta:_ AP Cost Reduction, AP Cost Increase   

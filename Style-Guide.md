@@ -109,6 +109,8 @@ _meta:_ INT -> ATK, ATK -> INT
       _meta:_ AP Recovery From Normal Attacks   
 * `Evasion AP cost`   
       _notes:_ Game often uses "Agility AP consumption"   
+* `Recovers AP for allies when using`
+      _meta:_ AP Recovery
 
 * `Symbology cast time`   
       _meta:_ Cast Time Reduction    
@@ -165,7 +167,7 @@ _meta:_ INT -> ATK, ATK -> INT
 * `Hitcount timer +00 second(s)`   
 _notes:_ Game uses "Hit counter"   
 
-* `Cancel bonus starts at 150% when using charge assault`
+* `Cancel bonus starts at 150% when using charge assault`   
 
 ##### CONDITIONALS 
 

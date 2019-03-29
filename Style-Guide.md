@@ -23,14 +23,15 @@ There be dragons here.
    
 
 **"Critical hit chance" vs. "Critical rate"**   
-notes: Game uses 'Critical hit chance'   
+notes: Game uses 'Critical hit chance'.   
 
 **"Stun chance" vs. "Stun rate"**   
 
 **"silence" vs. "seal"**   
-notes: Game uses "silence" (but this seems like a misnomer, as the status prevents ATK as well as INT skills)
+notes: Game uses "silence" but this seems like a misnomer, as the status prevents ATK as well as INT skills.   
 
 ***
+### THE STYLE GUIDE  
 
 For simplicity and in order to minimize confusion, this style guide generally (but not always) follows in-game descriptions and conventions.
 
@@ -51,23 +52,30 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 
 
 
-### WE USE:
+#### _WE USE:_   
 
 * `[PRIMARY STAT]* +00%`   
 *`ATK` `INT` `DEF` `HP` `HIT` `GRD`   
       _meta:_ ATK, INT, DEF, HP, HIT, GRD   
 * `[PRIMARY STAT]* -00%`   
-*`ATK` `INT` `DEF` `HP` `HIT` `GRD`   
-      _meta:_ ATK Reduction, INT Reduction, DEF Reduction, HP Reduction, HIT Reduction, GRD Reduction     
+*`ATK` `INT` `DEF` `HIT` `GRD`   
+      _meta:_ ATK Reduction, INT Reduction, DEF Reduction, HIT Reduction, GRD Reduction   
+      _meta:_ Enemy ATK Reduction, Enemy INT Reduction, Enemy DEF Reduction, Enemy HIT Reduction, Enemy GRD Reduction         
+
+* `Converts 00% of INT to ATK` `Converts 00% of ATK to INT`   
+_meta:_ INT -> ATK, ATK -> INT   
 
 * `ATK damage dealt` `INT damage dealt`   
       _meta:_ ATK Damage, INT Damage   
 * `ATK damage taken` `INT damage taken`   
-      _meta:_ ATK Damage Taken Reduction, INT Damage Taken Reduction   
+      _meta:_ ATK Damage Taken Reduction, INT Damage Taken Reduction  
+      _meta:_ Enemy ATK Damage Taken, Enemy INT Damage Taken    
 * `Damage dealt`   
       _meta:_ Damage   
 * `Damage taken`   
       _meta:_ Damage Taken Reduction   
+      _meta:_ Enemy Damage Taken   
+
 * `Elemental damage dealt`   
       _notes:_ Game uses "All element damage dealt" or "All elemental damage dealt"   
 * `[ElEMENT]* damage dealt`   
@@ -107,7 +115,7 @@ For simplicity and in order to minimize confusion, this style guide generally (b
       _meta:_ Crit Rate   
 * `Critical damage`   
       _meta:_ Crit Damage   
-      _notes:_ Games uses "Critical hit damage dealt"   
+      _notes:_ Game uses "Critical hit damage dealt"   
 
 
 * `Absorbs 00% of damage dealt by normal attacks as HP`   
@@ -151,7 +159,7 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 _notes:_ Game uses "Hit counter"   
 
 
-CONDITIONALS: POSITIONING   
+##### CONDITIONALS: POSITIONING   
 
 * `at short range`   
       _buffCondition:_ Short Range   
@@ -163,7 +171,7 @@ CONDITIONALS: POSITIONING
       _buffCondition:_ In Front of Target   
 
 
-CONDITIONALS: OTHER   
+##### CONDITIONALS: OTHER   
 
 * `when at 100% HP`   
 
@@ -179,4 +187,4 @@ CONDITIONALS: OTHER
       _meta:_ When Not Holding Aggro   
 
 
-(need to add ENEMY reductions, INT <--> ATK conversion buffs)
+

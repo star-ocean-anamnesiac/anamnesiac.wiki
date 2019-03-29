@@ -96,6 +96,8 @@ _meta:_ INT -> ATK, ATK -> INT
       _meta:_ Single Target Damage   
       _notes:_ Game uses "Damage dealt to a single enemy" or "Single-target damage"   
 
+* `Additional hit that deals 00% more damage during normal attacks`   
+
 * `AP cost`   
       _meta:_ AP Cost Reduction, AP Cost Increase   
       _notes:_ Game usually uses "AP consumption"   
@@ -149,6 +151,9 @@ _meta:_ INT -> ATK, ATK -> INT
 * `Rush combo damage`   
 * `Rush gauge quota`   
 
+* `Imbues attacks with [element]*`   
+*`fire` `ice` `light` `dark` `lightning` `earth` `wind`   
+   
 * `Attacks have 00% chance to inflict [STATUS]*`   
 *`curse` `freeze` `paralysis` `poison` `silence`   
       _meta:_ Curse Attack Chance, Freeze Attack Chance, Paralysis Attack Chance, Poison Attack Chance, Silence Attack Chance

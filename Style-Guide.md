@@ -1,6 +1,6 @@
 There be dragons here. 
 
-**WIP!!!** Working on organization, in particular. Please don't hesitate to make suggestions for improvement!
+**WIP!!!** Working on organization, in particular. Please don't hesitate to make suggestions for improvement.
 
 ***
 
@@ -8,11 +8,14 @@ There be dragons here.
 
 **Sentence case vs. title case / German-style sentence case**    
 
-> _Sentence case:_ The cow jumped over the moon (only the first word capitalized, with exceptions for proper nouns, e.g. character/attack names, acronyms)
+> _Sentence case:_ **The cow jumped over the moon**   
+(Only the first word capitalized, with exceptions for proper nouns, e.g. character/attack names, acronyms.)
 
-> _Title case:_  The Cow Jumped Over the Moon (all significant words capitalized)
+> _Title case:_  **The Cow Jumped Over the Moon**  
+(All significant words capitalized.) 
 
-> _German-style sentence case:_  The Cow jumped over the Moon (all nouns are capitalized)
+> _German-style sentence case:_  **The Cow jumped over the Moon**   
+(All nouns are capitalized.)
 
 
 `Alnilam` is strongly for sentence case because she feels it 1) has a cleaner look; 2) is easier to read; 3) is easier to use and keep consistent, especially for new contributors; but she is open to discussion.   
@@ -20,12 +23,12 @@ There be dragons here.
    
 
 **"Critical hit chance" vs. "Critical rate"**   
-Notes: Game uses 'Critical hit chance'   
+notes: Game uses 'Critical hit chance'   
 
 **"Stun chance" vs. "Stun rate"**   
 
 **"silence" vs. "seal"**   
-
+notes: Game uses "silence" (but this seems like a misnomer, as the status prevents ATK as well as INT skills)
 
 ***
 
@@ -33,43 +36,61 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 
 * Primary stats are abbreviated as in-game: ATK, INT, DEF, HP, HIT, GRD
 
-* Other buffs and parameters are written out: Single target damage, Stun chance
+* Other buffs and parameters are written out:   
+>>> Single target damage   
+>>> Stun chance   
 
-* The stat/buff is written first, then number: ATK +25%, Single target damage +25% 
+* The stat/buff is written first, then number:   
+>>> ATK +25%   
+>>> Single target damage +25% 
 
-* Conditionals (hitcount, HP) are written last: ATK +50% when at 100% HP, INT +50% when hitcount is 100 or more, Damage taken -50% at short range
+* Conditionals (hitcount, HP) are written last:   
+>>> ATK +50% when at 100% HP   
+>>> INT +50% when hitcount is 100 or more   
+>>> Damage taken -50% at short range   
 
 
 
 ### WE USE:
 
-* `ATK` `INT` `DEF` `HP` `HIT` `GRD`   
-      _meta:_ ATK, INT, DEF, HP, HIT, GRD
+* `[PRIMARY STAT]* +00%`   
+*`ATK` `INT` `DEF` `HP` `HIT` `GRD`   
+      _meta:_ ATK, INT, DEF, HP, HIT, GRD   
+* `[PRIMARY STAT]* -00%`   
+*`ATK` `INT` `DEF` `HP` `HIT` `GRD`   
+      _meta:_ ATK Reduction, INT Reduction, DEF Reduction, HP Reduction, HIT Reduction, GRD Reduction     
 
-* `ATK damage dealt`   
-      _meta:_ ATK Damage
-* `ATK damage taken`   
-      _meta:_ ATK Damage Taken Reduction   
+* `ATK damage dealt` `INT damage dealt`   
+      _meta:_ ATK Damage, INT Damage   
+* `ATK damage taken` `INT damage taken`   
+      _meta:_ ATK Damage Taken Reduction, INT Damage Taken Reduction   
 * `Damage dealt`   
-      _meta:_ Damage
+      _meta:_ Damage   
+* `Damage taken`   
+      _meta:_ Damage Taken Reduction   
 * `Elemental damage dealt`   
-      _notes:_ Game uses "All element damage dealt" or "All elemental damage dealt"
-* `Fire damage dealt`   
-* `Dark damage dealt`   
-* `Ice damage dealt`   
-* `Light damage dealt`   
-* `Lightning damage dealt`   
+      _notes:_ Game uses "All element damage dealt" or "All elemental damage dealt"   
+* `[ElEMENT]* damage dealt`   
+*`Fire` `Ice` `Light` `Dark` `Lightning` `Earth` `Wind`   
+      _meta:_ Fire Damage, Ice Damage, Light Damage, Dark Damage, Lightning Damage, Earth Damage, Wind Damage   
+* `[ElEMENT]* damage taken`   
+*`Fire` `Ice` `Light` `Dark` `Lightning` `Earth` `Wind`   
+      _meta:_ Fire Damage Taken, Ice Damage Taken, Light Damage Taken, Dark Damage Taken, Lightning Damage Taken, Earth Damage Taken, Wind Damage Taken      
+
+* `Damage dealt +00% to [RACE]*`   
+      *`beasts` `birds` `divinities` `dragons` `humanoids` `insects` `machines` `plants` `undead`   
+      _meta:_ Damage To Beasts, Damage To Birds, Damage To Divinities, Damage To Dragons, Damage To Humans, Damage To Insects, Damage To Machines, Damage To Plants, Damage to Undead   
 
 * `Multiple target damage`   
       _meta:_ Multiple Target Damage   
       _notes:_ Game uses "Damage dealt +00% when attack hits multiple enemies"   
 * `Single target damage`   
       _meta:_ Single Target Damage   
-      _notes:_ Game uses "Damage dealt to a single enemy" or sometimes "Single-target damage"   
+      _notes:_ Game uses "Damage dealt to a single enemy" or "Single-target damage"   
 
 * `AP cost`   
-      _meta:_ AP Cost Reduction   
-      _notes:_ Game sometimes uses "AP consumption"   
+      _meta:_ AP Cost Reduction, AP Cost Increase   
+      _notes:_ Game usually uses "AP consumption"   
 * `AP recovery`   
       _meta:_ AP Recovery   
       _notes:_ Game uses 'AP recovery speed'   
@@ -79,7 +100,7 @@ For simplicity and in order to minimize confusion, this style guide generally (b
       _notes:_ Game often uses "Agility AP consumption"   
 
 * `Symbology cast time`   
-      _meta:_ Cast Time Reduction _need to add Mavelle's cast time increase_   
+      _meta:_ Cast Time Reduction    
       _notes:_ Game uses "Symbol invoking time"   
 
 * `Critical hit chance`   
@@ -120,8 +141,9 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 * `Rush combo damage`   
 * `Rush gauge quota`   
 
-* `Attacks have 00% chance to inflict curse/freeze/paralysis/poison/silence`   
-      _meta:_ Curse Attack Chance, Freeze Attack Chance, etc.   
+* `Attacks have 00% chance to inflict [STATUS]*`   
+*`curse` `freeze` `paralysis` `poison` `silence`   
+      _meta:_ Curse Attack Chance, Freeze Attack Chance, Paralysis Attack Chance, Poison Attack Chance, Silence Attack Chance
 
 * `Repel`   
 * `Taunt`   
@@ -155,3 +177,6 @@ CONDITIONALS: OTHER
       _meta:_ When Holding Aggro   
 * `when not targeted by enemy`   
       _meta:_ When Not Holding Aggro   
+
+
+(need to add ENEMY reductions, INT <--> ATK conversion buffs)

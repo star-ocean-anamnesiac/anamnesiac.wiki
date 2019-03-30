@@ -4,9 +4,9 @@ There be dragons here.
 
 ***
 
-### To discuss and resolve:
+#### _To discuss and resolve:_   
 
-**Sentence case vs. title case / German-style sentence case**    
+* **Sentence case vs. title case / German-style sentence case**    
 
 > _Sentence case:_ **The cow jumped over the moon**   
 (Only the first word capitalized, with exceptions for proper nouns, e.g. character/attack names, acronyms.)
@@ -15,19 +15,11 @@ There be dragons here.
 (All significant words capitalized.) 
 
 > _German-style sentence case:_  **The Cow jumped over the Moon**   
-(All nouns are capitalized.)
+(All nouns are capitalized.)   
 
+Current consensus is tentatively for sentence case, largely for convenience (it is easier to use and maintain).
 
-`Alnilam` is strongly for sentence case because she feels it 1) has a cleaner look; 2) is easier to read; 3) is easier to use and keep consistent, especially for new contributors; but she is open to discussion.   
-
-   
-
-**"Critical hit chance" vs. "Critical rate"**   
-notes: Game uses 'Critical hit chance'.   
-
-**"Stun chance" vs. "Stun rate"**   
-
-**"silence" vs. "seal"**   
+* **"silence" vs. "seal"**   
 notes: Game uses "silence" but this seems like a misnomer, as the status prevents ATK as well as INT skills.   
 
 ***
@@ -41,48 +33,52 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 >>> Single target damage   
 >>> Stun rate   
 
-* The stat/buff is written first, then number:   
+* Stat/buff is written first, then number:   
 >>> ATK +25%   
->>> Single target damage +25% 
+>>> Single target damage +30%   
+>>> Critical hit chance +15%
 
-* Conditionals (hitcount, HP) are written last:   
+* Conditionals (hitcount, HP, positioning, etc.) are written last:   
 >>> ATK +50% when at 100% HP   
 >>> INT +50% when hitcount is 100 or more   
->>> Damage taken -50% at short range   
+>>> Damage taken -20% at short range   
 
 
 
 #### _WE USE:_   
 
-* `[PRIMARY STAT]* +00%`   
+* `[PRIMARY STAT]* +00%`      
+`[PRIMARY STAT]* +00% after using [BATTLE SKILL]`   
 *`ATK` `INT` `DEF` `HP` `HIT` `GRD`   
       _meta:_ ATK, INT, DEF, HP, HIT, GRD   
+
 * `[PRIMARY STAT]* -00%`    
 *`ATK` `INT` `DEF` `HIT` `GRD`   
       _meta:_ ATK Reduction, INT Reduction, DEF Reduction, HIT Reduction, GRD Reduction   
       _meta:_ Enemy ATK Reduction, Enemy INT Reduction, Enemy DEF Reduction, Enemy HIT Reduction, Enemy GRD Reduction         
-* `ATK -00% inflicted by [SKILL]`
+* `[PRIMARY STAT]* -00% inflicted by [BATTLE SKILL]`   
       _meta:_ Enemy ATK Reduction, Enemy INT Reduction, Enemy DEF Reduction, Enemy HIT Reduction, Enemy GRD Reduction 
 
 * `Converts 00% of INT to ATK` `Converts 00% of ATK to INT`   
 _meta:_ INT -> ATK, ATK -> INT   
 
-* `ATK damage dealt` `INT damage dealt`   
+* `ATK damage dealt +00%` `INT damage dealt +00%`   
       _meta:_ ATK Damage, INT Damage   
 * `ATK damage taken` `INT damage taken`   
       _meta:_ ATK Damage Taken Reduction, INT Damage Taken Reduction  
       _meta:_ Enemy ATK Damage Taken, Enemy INT Damage Taken    
-* `Damage dealt`   
+* `Damage dealt +00%`   
+`Damage dealt +00% by [BATTLE SKILL]`   
       _meta:_ Damage   
 * `Damage taken`   
       _meta:_ Damage Taken Reduction   
       _meta:_ Enemy Damage Taken   
-* `Damage taken +00% inflicted by [SKILL]`   
+* `Damage taken +00% inflicted by [BATTLE SKILL]`   
       _meta:_ Enemy Damage Taken   
 
-* `Elemental damage dealt`   
+* `Elemental damage dealt +00%`   
       _notes:_ Game uses "All element damage dealt" or "All elemental damage dealt"   
-* `[ElEMENT]* damage dealt`   
+* `[ElEMENT]* damage dealt +00%`   
 *`Fire` `Ice` `Light` `Dark` `Lightning` `Earth` `Wind`   
       _meta:_ Fire Damage, Ice Damage, Light Damage, Dark Damage, Lightning Damage, Earth Damage, Wind Damage   
 * `[ElEMENT]* damage taken`   
@@ -100,29 +96,29 @@ _meta:_ INT -> ATK, ATK -> INT
       _meta:_ Single Target Damage   
       _notes:_ Game uses "Damage dealt to a single enemy" or "Single-target damage"   
 
-* `Additional hit that deals 00% more damage during normal attacks`
-* `Additional hit that deals 00% more damage when using skills`   
+* `Additional hit that deals 00% more damage during normal attacks`  
+`Additional hit that deals 00% more damage when using [BATTLE SKILL]`   
 
 * `AP cost`   
       _meta:_ AP Cost Reduction, AP Cost Increase   
       _notes:_ Game usually uses "AP consumption"   
-* `AP recovery`   
+* `AP recovery +00%`   
       _meta:_ AP Recovery   
       _notes:_ Game uses 'AP recovery speed'   
-* `Normal attack AP recovery`   
+* `Normal attack AP recovery +00%`   
       _meta:_ AP Recovery From Normal Attacks   
 * `Evasion AP cost`   
       _notes:_ Game often uses "Agility AP consumption"   
-* `Recovers AP for allies when using`
+* `Recovers AP for allies when using [BATTLE SKILL]`   
       _meta:_ AP Recovery
 
-* `Symbology cast time`   
+* `Symbology cast time -00%`   
       _meta:_ Cast Time Reduction    
       _notes:_ Game uses "Symbol invoking time"   
 
 * `Stun rate`   
       _meta:_ Stun Rate   
-      _notes:_ Game uses "+00% chance of causing stun"
+      _notes:_ Game uses "+00% chance of causing stun"   
 
 * `Critical hit chance`   
       _meta:_ Crit Rate   
@@ -132,15 +128,17 @@ _meta:_ INT -> ATK, ATK -> INT
 
 
 * `Absorbs 00% of damage dealt by normal attacks as HP`   
+`Absorbs 00% of damage dealt by skills as HP`   
       _notes:_ Also known as "lifesteal"   
-* `Absorbs 00% of damage dealt by skills as HP`  
 
 * `Recovers +00% HP`   
-* `Recovers +00% HP every 00 seconds`   
-* `Recovers +00% HP every 00 second(s) during charge assault standby`   
+`Recovers +00% HP every 00 seconds`   
+* `Recovers +00% HP every 00 second(s) during charge assault standby` ? 
 
 
 * `No flinching when taking damage of 00% HP or less`   
+`No flinching when taking damage of 00% HP or less during an air attack`   
+`No flinching when casting symbology`   
       _notes:_ Also known as "anti-flinch" or "super armor"   
 
 * `00% chance of surviving a lethal attack at 00% HP or more`   
@@ -157,8 +155,14 @@ _meta:_ INT -> ATK, ATK -> INT
 
 * `Nullifies critical damage penalty during charge assault`   
 
+* `Cancel bonus starts at 150% when using charge assault`  
+
 * `Nullifies Rush Gauge Reduction Fields`   
-* `Nullifies Movement Rate Reduction Fields`   
+* `Nullifies Movement Rate Reduction Fields`  
+ 
+* `Nullifies [STATUS]*` `Nullifies [STATUS]* for 00 seconds`    
+*`curse` `freeze` `paralysis` `poison` `silence`   
+      _note:_ Duration must be manually written out in Talent descriptions   
 
 * `Rush combo damage`   
 * `Rush gauge quota`   
@@ -174,10 +178,9 @@ _meta:_ INT -> ATK, ATK -> INT
 * `Taunt`   
 * `Hitcount timer +00 second(s)`   
 _notes:_ Game uses "Hit counter"   
+ 
 
-* `Cancel bonus starts at 150% when using charge assault`   
-
-##### CONDITIONALS 
+#### CONDITIONALS 
 
 * `at short range`   
       _buffCondition:_ Short Range   
@@ -200,6 +203,40 @@ _notes:_ Game uses "Hit counter"
       _meta:_ When Holding Aggro   
 * `when not targeted by enemy`   
       _meta:_ When Not Holding Aggro   
+
+* `after using [BATTLE SKILL]`   
+
+
+#### META FIELD "all:" 
+
+* If talent/buff is party-wide:
+>>> all: true   
+
+* If talent/buff is conditional:    
+>>> all: Attackers   
+>>> all: Invokers   
+>>> all: Short Range Weapons   
+
+* If talent/buff has multiple conditionals:  
+>>> all: Attackers/All Defenders   
+>>> all: Invokers/All Healers/All Long Range Weapons   
+
+* If talent/buff has multiple conditionals that include self:   
+>>> all: Attackers/Self   
+>>> all: Long Range Weapons/All Sharpshooters/Self   
+
+
+#### META FIELD "shortEffects:"
+
+The optional "shortEffects" function allows you to condense a multi-part talent or rush description so that it is shorter and easier to read when a character entry is pulled up on the app or via the ?char and ?charc bot commands on the Discord. **Standard meta fields for each buff must still be filled in as usual.** Note that duration and any party/self conditionals must be included in a shortEffects description.   
+
+>>> AP cost -80% and symbology cast time -80% (Self/10s)   
+
+>>> Recovers 40% HP, and single target damage +40% (All Party/20s)     
+
+>>> No flinching when casting symbology (Self/40s), and AP recovery +50% (All Party/30s)   
+
+>>> DEF +30% (All Party/20s) and DEF -30% (All Enemies/20s)   
 
 
 

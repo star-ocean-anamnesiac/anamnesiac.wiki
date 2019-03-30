@@ -71,7 +71,7 @@ _buff:_ INT -> ATK, ATK -> INT
 * `Damage dealt +00%`   
 `Damage dealt +00% by [BATTLE SKILL]`   
       _buff:_ Damage   
-* `Damage taken`   
+* `Damage taken -00%`   
       _buff:_ Damage Taken Reduction   
       _buff:_ Enemy Damage Taken   
 * `Damage taken +00% inflicted by [BATTLE SKILL]`   
@@ -82,9 +82,9 @@ _buff:_ INT -> ATK, ATK -> INT
 * `[ElEMENT]* damage dealt +00%`   
 *`Fire` `Ice` `Light` `Dark` `Lightning` `Earth` `Wind`   
       _buff:_ Fire Damage, Ice Damage, Light Damage, Dark Damage, Lightning Damage, Earth Damage, Wind Damage   
-* `[ElEMENT]* damage taken`   
+* `[ElEMENT]* damage taken -00%`   
 *`Fire` `Ice` `Light` `Dark` `Lightning` `Earth` `Wind`   
-      _buff:_ Fire Damage Taken, Ice Damage Taken, Light Damage Taken, Dark Damage Taken, Lightning Damage Taken, Earth Damage Taken, Wind Damage Taken      
+      _buff:_ Fire Damage Reduction, Ice Damage Reduction, Light Damage Reduction, Dark Damage Reduction, Lightning Damage Reduction, Earth Damage Reduction, Wind Damage Reduction         
 
 * `Damage dealt +00% to [RACE]*`   
       *`beasts` `birds` `divinities` `dragons` `humanoids` `insects` `machines` `plants` `undead`   
@@ -166,6 +166,7 @@ _buff:_ INT -> ATK, ATK -> INT
       _note:_ Duration must be manually written out in Talent descriptions   
 
 * `Rush combo damage`   
+      _meta:_ Rush Damage   
 * `Rush gauge quota`   
 
 * `Imbues attacks with [element]*`   
@@ -221,10 +222,12 @@ _notes:_ Game uses "Hit counter"
 >>> all: Attackers   
 >>> all: Invokers   
 >>> all: Short Range Weapons   
+>>> all: Long Range Weapons
 
 * If talent/buff has multiple conditionals:  
 >>> all: Attackers/All Defenders   
 >>> all: Invokers/All Healers/All Long Range Weapons   
+>>> all: Enemies   
 
 * If talent/buff has multiple conditionals that include self:   
 >>> all: Attackers/Self   
@@ -233,15 +236,16 @@ _notes:_ Game uses "Hit counter"
 
 #### META FIELD "shortEffects:"
 
-The optional "shortEffects" function allows you to condense a multi-part talent or rush description so that it is shorter and easier to read when a character entry is pulled up on the app or via the ?char and ?charc bot commands on the Discord. **Standard meta fields for each unique buff must still be filled in as usual.** Note that duration and any party/self conditionals must be included in a shortEffects description.   
+"shortEffects" allows you to optionally condense a multi-part talent or rush description so that it is shorter and easier to read when a character entry is pulled up on the app or the Discord. **Standard meta fields for each unique buff must still be filled in as usual.** Note that duration and party/self conditionals must be included in a shortEffects description.   
 
 >>> AP cost -80% and symbology cast time -80% (Self/10s)   
 
->>> Recovers 40% HP, and single target damage +40% (All Party/20s)     
+>>> Recovers 50% HP, and ATK damage dealt +30% (All Party/20s)   
 
 >>> No flinching when casting symbology (Self/40s), and AP recovery +50% (All Party/30s)   
 
 >>> DEF +30% (All Party/20s) and DEF -30% (All Enemies/20s)   
+
 
 
 

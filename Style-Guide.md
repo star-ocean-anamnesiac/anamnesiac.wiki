@@ -33,7 +33,7 @@ notes: Game uses "silence" but this seems like a misnomer, as the status prevent
 ***
 ### THE STYLE GUIDE  
 
-For simplicity and in order to minimize confusion, this style guide generally (but not always) follows in-game descriptions and conventions.
+For simplicity and in order to minimize confusion, this style guide generally (but not always) follows in-game descriptions and conventions. Major changes or edits should not be made without discussion and consensus.
 
 * Primary stats are abbreviated as in-game: ATK, INT, DEF, HP, HIT, GRD
 

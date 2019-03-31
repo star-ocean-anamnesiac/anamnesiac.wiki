@@ -73,7 +73,6 @@ _buff:_ INT -> ATK, ATK -> INT
       _buff:_ Damage   
 * `Damage taken -00%`   
       _buff:_ Damage Taken Reduction   
-      _buff:_ Enemy Damage Taken   
 * `Damage taken +00% inflicted by [BATTLE SKILL]`   
       _buff:_ Enemy Damage Taken   
 

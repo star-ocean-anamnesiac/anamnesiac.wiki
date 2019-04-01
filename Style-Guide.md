@@ -17,8 +17,8 @@ Game is not consistent but seems to use "rate" more often.
 
 For simplicity and in order to minimize confusion, this style guide generally (but not always) follows in-game descriptions and conventions. Major changes or edits should not be made without discussion and consensus.  
 
-* We use **sentence lettercase**. Only the first letter of the sentence and proper nouns (character and skill names) are capitalized, and a period/stop is not necessary:   
->>> Critical hit chance +50% and critical damage +30% when hitcount is 100 or more   
+* We use **sentence letter case**. Only the first letter of the sentence and proper nouns (character and skill names) are capitalized, and a period/stop is not necessary:   
+>>> Critical hit chance +50% and critical damage +30% when hitcount is >100     
 
 * Primary stats are abbreviated as in-game: ATK, INT, DEF, HP, HIT, GRD
 
@@ -36,7 +36,7 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 >>> INT +50% when hitcount is >100  
 >>> Damage taken -20% at short range   
 
-* Note that the 'buff' meta field requires exact phrasing and lettercase.   
+* Note that the 'buff' meta field requires exact phrasing and letter case.   
 
 
 #### _WE USE:_   
@@ -124,8 +124,8 @@ _buff:_ INT -> ATK, ATK -> INT
 `Absorbs 00% of damage dealt by skills as HP`   
       _notes:_ Also known as "lifesteal"   
 
-* `Recovers +00% HP`   
-`Recovers +00% HP every 00 seconds`   
+* `Recovers +00% of max HP`   
+`Recovers +00% of max HP every 00 seconds`   
 * `Recovers +00% HP every 00 second(s) during charge assault standby` 
 
 
@@ -154,7 +154,8 @@ _buff:_ INT -> ATK, ATK -> INT
 `Nullifies movement rate reduction fields`   
 `Nullifies AP recovery reduction fields`   
 `Nullifies AP recovery/movement rate reduction fields`    
- 
+
+* `Nullifies status ailments`    
 * `Nullifies [STATUS]*` `Nullifies [STATUS]* for 00 seconds`    
 *`curse` `freeze` `paralysis` `poison` `silence`   
       _note:_ Duration must be manually written out in Talent descriptions   
@@ -177,7 +178,7 @@ _notes:_ Game uses "Hit counter"
  
 
 #### CONDITIONALS* 
-*The meta field 'buffCondition' does not require exact phrasing and lettercase, but consistency is still helpful.    
+*The meta field 'buffCondition' does not require exact phrasing and letter case, but consistency is still helpful.    
 
 * `at short range`   
       _buffCondition:_ Short Range   
@@ -219,22 +220,22 @@ _notes:_ Game uses "Hit counter"
 >>> all: Long Range Weapons
 
 * If talent/buff has multiple conditionals:  
->>> all: Attackers/All Defenders   
->>> all: Invokers/All Healers/All Long Range Weapons   
+>>> all: Attackers/Defenders   
+>>> all: Invokers/Healers/Long Range Weapons   
 >>> all: Enemies   
 
 * If talent/buff has multiple conditionals that include self:   
 >>> all: Attackers/Self   
->>> all: Long Range Weapons/All Sharpshooters/Self   
+>>> all: Long Range Weapons/Sharpshooters/Self   
 
 
 #### META FIELD "shortEffects:"
 
-"shortEffects" is optional and allows you to condense a multi-part talent or rush description so that it is shorter and easier to read when viewed on the app or the Discord. **Standard meta fields for each unique buff must still be filled in as usual.** Note that duration and party/self conditionals must be included in a shortEffects description.   
+"shortEffects" is **optional** and allows you to condense a multi-part talent or rush description so that it is shorter and easier to read when viewed on the app or the Discord. **Standard meta fields for each unique buff must still be filled in as usual.** Note that duration and party/self conditionals must be included in a shortEffects description.   
 
 >>> AP cost -80% and symbology cast time -80% (Self)   
 
->>> Recovers 50% HP, and ATK damage dealt +30% (All Party/20s)   
+>>> Recovers 50% of max HP, and ATK damage dealt +30% (All Party/20s)   
 
 >>> No flinching when casting symbology (Self/40s), and AP recovery +50% (All Party/30s)   
 

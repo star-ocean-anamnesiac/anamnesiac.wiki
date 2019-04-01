@@ -4,20 +4,7 @@ There be dragons here.
 
 ***
 
-#### _To discuss and resolve:_   
-
-* **Sentence case vs. title case / German-style sentence case**    
-
-> _Sentence case:_ **The cow jumped over the moon**   
-(Only the first word capitalized, with exceptions for proper nouns, e.g. character/attack names, acronyms.)
-
-> _Title case:_  **The Cow Jumped Over the Moon**  
-(All significant words capitalized.) 
-
-> _German-style sentence case:_  **The Cow jumped over the Moon**   
-(All nouns are capitalized.)   
-
-Current consensus is tentatively for sentence case, largely for convenience (it is easier to use and maintain).
+#### _To discuss and resolve:_  
 
 * **"silence" vs. "seal"**   
 notes: Game uses "silence" but this seems like a misnomer, as the status prevents ATK as well as INT skills.   
@@ -25,7 +12,10 @@ notes: Game uses "silence" but this seems like a misnomer, as the status prevent
 ***
 ### THE STYLE GUIDE  
 
-For simplicity and in order to minimize confusion, this style guide generally (but not always) follows in-game descriptions and conventions. Major changes or edits should not be made without discussion and consensus.
+For simplicity and in order to minimize confusion, this style guide generally (but not always) follows in-game descriptions and conventions. Major changes or edits should not be made without discussion and consensus.  
+
+* We use slightly modified **sentence lettercase**. Only the first letter of the sentence and proper nouns (character and skill names) are capitalized, and no period/stop is necessary:   
+>>> ATK +20%, and critical hit chance +30% when hitcount is 100 or more   
 
 * Primary stats are abbreviated as in-game: ATK, INT, DEF, HP, HIT, GRD
 
@@ -153,12 +143,14 @@ _buff:_ INT -> ATK, ATK -> INT
 * `Evasion possible during air attacks`   
       _notes:_ Also known as "air dodge"   
 
-* `Nullifies critical damage penalty during charge assault`   
+* `Nullifies charge assault critical damage penalty`   
 
 * `Cancel bonus starts at 150% when using charge assault`  
 
-* `Nullifies Rush Gauge Reduction Fields`   
-* `Nullifies Movement Rate Reduction Fields`  
+* `Nullifies rush gauge reduction fields`   
+`Nullifies movement rate reduction fields`   
+`Nullifies AP recovery reduction fields`   
+`Nullifies AP recovery/movement rate reduction fields`    
  
 * `Nullifies [STATUS]*` `Nullifies [STATUS]* for 00 seconds`    
 *`curse` `freeze` `paralysis` `poison` `silence`   
@@ -194,7 +186,7 @@ _notes:_ Game uses "Hit counter"
       _buffCondition:_ In Front of Target   
 
 * `when at 100% HP`   
-      _buffCondition:_ HP is 100% ?
+      _buffCondition:_ HP is 100 ?
 
 * `when hitcount is 00 or more`   
       _buffCondition:_ Hit Count > 00 ?   
@@ -235,7 +227,7 @@ _notes:_ Game uses "Hit counter"
 
 #### META FIELD "shortEffects:"
 
-"shortEffects" allows you to optionally condense a multi-part talent or rush description so that it is shorter and easier to read when a character entry is pulled up on the app or the Discord. **Standard meta fields for each unique buff must still be filled in as usual.** Note that duration and party/self conditionals must be included in a shortEffects description.   
+"shortEffects" is optional and allows you to condense a multi-part talent or rush description so that it is shorter and easier to read when viewed on the app or the Discord. **Standard meta fields for each unique buff must still be filled in as usual.** Note that duration and party/self conditionals must be included in a shortEffects description.   
 
 >>> AP cost -80% and symbology cast time -80% (Self/10s)   
 

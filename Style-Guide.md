@@ -14,8 +14,8 @@ notes: Game uses "silence" but this seems like a misnomer, as the status prevent
 
 For simplicity and in order to minimize confusion, this style guide generally (but not always) follows in-game descriptions and conventions. Major changes or edits should not be made without discussion and consensus.  
 
-* We use **sentence lettercase**. Only the first letter of the sentence and proper nouns (character and skill names) are capitalized, and no period/stop is necessary:   
->>> ATK +20%, and critical hit chance +30% when hitcount is 100 or more   
+* We use **sentence lettercase**. Only the first letter of the sentence and proper nouns (character and skill names) are capitalized, and a period/stop is not necessary:   
+>>> Critical hit chance +50% and critical damage +30% when hitcount is 100 or more   
 
 * Primary stats are abbreviated as in-game: ATK, INT, DEF, HP, HIT, GRD
 

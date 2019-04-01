@@ -6,8 +6,11 @@ There be dragons here.
 
 #### _To discuss and resolve:_  
 
-* **"silence" vs. "seal"**   
-notes: Game uses "silence" but this seems like a misnomer, as the status prevents ATK as well as INT skills.   
+* `Movement rate` vs `Movement speed`  
+
+* `Evasion rate` (same as above)   
+Game is not consistent but seems to use "rate" more often.   
+
 
 ***
 ### THE STYLE GUIDE  

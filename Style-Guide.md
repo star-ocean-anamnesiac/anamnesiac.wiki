@@ -29,8 +29,8 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 >>> Critical hit chance +15%
 
 * Conditionals (hitcount, HP, positioning, etc.) are written last:   
->>> ATK +50% when at 100% HP   
->>> INT +50% when hitcount is 100 or more   
+>>> ATK +50% when HP is 100%
+>>> INT +50% when hitcount is >100  
 >>> Damage taken -20% at short range   
 
 * Note that the 'buff' meta field requires exact phrasing and lettercase.   
@@ -123,15 +123,15 @@ _buff:_ INT -> ATK, ATK -> INT
 
 * `Recovers +00% HP`   
 `Recovers +00% HP every 00 seconds`   
-* `Recovers +00% HP every 00 second(s) during charge assault standby` ? 
+* `Recovers +00% HP every 00 second(s) during charge assault standby` 
 
 
-* `No flinching when taking damage of 00% HP or less`   
-`No flinching when taking damage of 00% HP or less during an air attack`   
+* `No flinching when taking damage of 00% of max HP or less`   
+`No flinching when taking damage of 00% of max HP or less during an air attack`   
 `No flinching when casting symbology`   
       _notes:_ Also known as "anti-flinch" or "super armor"   
 
-* `00% chance of surviving a lethal attack at 00% HP or more`   
+* `00% chance of surviving a lethal attack at 00% of max HP or more`   
       _notes:_ Also known as "guts"   
 
 
@@ -185,14 +185,14 @@ _notes:_ Game uses "Hit counter"
 * `when in front of target`   
       _buffCondition:_ In Front of Target   
 
-* `when at 100% HP`   
+* `when HP is 100%`   
       _buffCondition:_ HP is 100 ?
 
-* `when hitcount is 00 or more`   
-      _buffCondition:_ Hit Count > 00 ?   
+* `when hitcount is >00`   
+      _buffCondition:_ Hit Count > 00   
       _notes:_ Game uses "at 00 hits"   
 
-* `when skill chain is 00 or more`   
+* `when skill chain is >00`   
       _buffCondition:_ Skill Chain 00+ ?   
       _notes:_ Game uses "during 00 skill chain or more" and "during 00 skill combos or more"   
 
@@ -229,7 +229,7 @@ _notes:_ Game uses "Hit counter"
 
 "shortEffects" is optional and allows you to condense a multi-part talent or rush description so that it is shorter and easier to read when viewed on the app or the Discord. **Standard meta fields for each unique buff must still be filled in as usual.** Note that duration and party/self conditionals must be included in a shortEffects description.   
 
->>> AP cost -80% and symbology cast time -80% (Self/10s)   
+>>> AP cost -80% and symbology cast time -80% (Self)   
 
 >>> Recovers 50% HP, and ATK damage dealt +30% (All Party/20s)   
 
@@ -237,6 +237,8 @@ _notes:_ Game uses "Hit counter"
 
 >>> DEF +30% (All Party/20s) and DEF -30% (All Enemies/20s)   
 
+>>> Critical hit chance +10%/+20%/+30% when hitcount is >100/>150/>200 (All Party)
+ 
 
 
 

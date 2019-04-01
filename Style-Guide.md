@@ -134,7 +134,7 @@ _buff:_ INT -> ATK, ATK -> INT
 `No flinching when casting symbology`   
       _notes:_ Also known as "anti-flinch" or "super armor"   
 
-* `00% chance of surviving a lethal attack at 00% of max HP or more`   
+* `00% chance of surviving a lethal attack when at 00% of max HP or more`   
       _notes:_ Also known as "guts"   
 
 

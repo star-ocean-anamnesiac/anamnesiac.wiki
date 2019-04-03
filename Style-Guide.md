@@ -50,7 +50,7 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 *`ATK` `INT` `DEF` `HIT` `GRD`   
       _buff:_ ATK Reduction, INT Reduction, DEF Reduction, HIT Reduction, GRD Reduction   
       _buff:_ Enemy ATK Reduction, Enemy INT Reduction, Enemy DEF Reduction, Enemy HIT Reduction, Enemy GRD Reduction         
-* `[PRIMARY STAT]* -00% inflicted by [BATTLE SKILL]`   
+* `[PRIMARY STAT]* -00% when hit by [BATTLE SKILL]`   
       _buff:_ Enemy ATK Reduction, Enemy INT Reduction, Enemy DEF Reduction, Enemy HIT Reduction, Enemy GRD Reduction 
 
 * `Converts 00% of INT to ATK` `Converts 00% of ATK to INT`   
@@ -66,7 +66,7 @@ _buff:_ INT -> ATK, ATK -> INT
       _buff:_ Damage   
 * `Damage taken -00%`   
       _buff:_ Damage Taken Reduction   
-* `Damage taken +00% inflicted by [BATTLE SKILL]`   
+* `Damage taken +00% when hit by [BATTLE SKILL]`   
       _buff:_ Enemy Damage Taken   
 
 * `Elemental damage dealt +00%`   
@@ -207,6 +207,7 @@ _notes:_ Game uses "Hit counter"
       _buffCondition:_ When Not Holding Aggro   
 
 * `after using [BATTLE SKILL]`   
+* `when hit by [BATTLE SKILL]`   
 
 
 #### META FIELD "all:" 

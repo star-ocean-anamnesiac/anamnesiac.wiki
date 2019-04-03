@@ -132,6 +132,7 @@ _buff:_ INT -> ATK, ATK -> INT
 * `No flinching when taking damage of 00% of max HP or less`   
 `No flinching when taking damage of 00% of max HP or less during an air attack`   
 `No flinching when casting symbology`   
+`No flinching after using [BATTLE SKILL]`   
       _notes:_ Also known as "anti-flinch" or "super armor"   
 
 * `00% chance of surviving a lethal attack when at 00% of max HP or more`   

@@ -115,9 +115,8 @@ _buff:_ INT -> ATK, ATK -> INT
 
 * `Critical hit chance`   
       _buff:_ Crit Rate   
-* `Critical damage`   
-      _buff:_ Crit Damage   
-      _notes:_ Game uses "Critical hit damage dealt"   
+* `Critical damage dealt`   
+      _buff:_ Crit Damage      
 
 
 * `Absorbs 00% of damage dealt by normal attacks as HP`   
@@ -207,7 +206,10 @@ _notes:_ Game uses "Hit counter"
       _buffCondition:_ When Not Holding Aggro   
 
 * `after using [BATTLE SKILL]`   
-* `when hit by [BATTLE SKILL]`   
+* `when hit by [BATTLE SKILL]`  
+
+* `when casting symbology`   
+* `while inflicted with [STATUS]`     
 
 
 #### META FIELD "all:" 
@@ -233,18 +235,21 @@ _notes:_ Game uses "Hit counter"
 
 #### META FIELD "shortEffects:"
 
-"shortEffects" is **optional** and allows you to condense a multi-part talent or rush description so that it is shorter and easier to read when viewed on the app or the Discord. **Standard meta fields for each unique buff must still be filled in as usual.** Note that duration and party/self conditionals must be included in a shortEffects description.   
+"shortEffects" is **optional** and allows you to condense a multi-part Talent or Rush description so that it is shorter and easier to read when viewed on the app or the Discord. **Standard meta fields for each unique buff must still be filled in as usual.** Note that when applicable, duration and party/self/enemy conditionals must be included in a shortEffects description.   
+For Talents, it is generally preferable to list unique buffs separately, but there will be times when doing so is not feasible.   
 
 >>> AP cost -80% and symbology cast time -80% (Self)   
 
->>> Recovers 50% of max HP, and ATK damage dealt +30% (All Party/20s)   
+>>> Recovers 50% of max HP and ATK damage dealt +30% (All Party/20s)   
 
->>> No flinching when casting symbology (Self/40s), and AP recovery +50% (All Party/30s)   
+>>> No flinching when casting symbology (Self/40s) and AP recovery +50% (All Party/30s)   
 
 >>> DEF +30% (All Party/20s) and DEF -30% (All Enemies/20s)   
 
 >>> Critical hit chance +10%/+20%/+30% when hitcount is >100/>150/>200 (All Party)
  
+>>> ATK +30%/+50% when HP is >0%/>100% (All Party)   
 
+>>> Critical hit chance and critical damage dealt +20% when hitcount is >100 (All Party)
 
 

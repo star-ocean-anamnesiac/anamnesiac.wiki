@@ -163,6 +163,7 @@ _buff:_ INT -> ATK, ATK -> INT
 * `Rush combo damage`   
       _meta:_ Rush Damage   
 * `Rush gauge quota`   
+* `[SKILL] fills allies' rush gauge by a small amount`
 
 * `Imbues attacks with [element]*`   
 *`fire` `ice` `light` `dark` `lightning` `earth` `wind`   
@@ -204,12 +205,17 @@ _notes:_ Game uses "Hit counter"
       _buffCondition:_ When Holding Aggro   
 * `when not targeted by enemy`   
       _buffCondition:_ When Not Holding Aggro   
+* `when [CHARACTER] is close to target` ?
 
 * `after using [BATTLE SKILL]`   
 * `when hit by [BATTLE SKILL]`  
 
-* `when casting symbology`   
-* `while inflicted with [STATUS]`     
+* `when attacking`   
+* `when casting symbology`  
+
+* `when stunned`   
+* `when [STATUSed]*`  
+*`curseed` `frozen` `paralyzed` `poisoned` `silenced`   
 
 
 #### META FIELD "all:" 
@@ -246,9 +252,7 @@ For Talents, it is generally preferable to list unique buffs separately, but the
 
 >>> DEF +30% (All Party/20s) and DEF -30% (All Enemies/20s)   
 
->>> Critical hit chance +10%/+20%/+30% when hitcount is >100/>150/>200 (All Party)
- 
->>> ATK +30%/+50% when HP is >0%/>100% (All Party)   
+>>> Critical hit chance +10%/+20%/+30% when hitcount is >100/>150/>200 (All Party)   
 
 >>> Critical hit chance and critical damage dealt +20% when hitcount is >100 (All Party)
 

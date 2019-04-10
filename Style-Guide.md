@@ -205,7 +205,7 @@ _notes:_ Game uses "Hit counter"
       _buffCondition:_ When Holding Aggro   
 * `when not targeted by enemy`   
       _buffCondition:_ When Not Holding Aggro   
-* `when [CHARACTER] is close to target` ?
+* `when [CHARACTER] is at short range`   
 
 * `after using [BATTLE SKILL]`   
 * `when hit by [BATTLE SKILL]`  

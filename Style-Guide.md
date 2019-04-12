@@ -63,7 +63,9 @@ _buff:_ INT -> ATK, ATK -> INT
       _buff:_ Enemy ATK Damage Taken, Enemy INT Damage Taken    
 * `Damage dealt +00%`   
 `Damage dealt +00% by [BATTLE SKILL]`   
+`Damage dealt +00% when using charge assault`   
       _buff:_ Damage   
+
 * `Damage taken -00%`   
       _buff:_ Damage Taken Reduction   
 * `Damage taken +00% when hit by [BATTLE SKILL]`   
@@ -164,7 +166,7 @@ _buff:_ INT -> ATK, ATK -> INT
 * `Rush combo damage`   
       _meta:_ Rush Damage   
 * `Rush gauge quota`   
-* `[SKILL] fills allies' rush gauge by a small amount`
+* `[BATTLE SKILL] fills allies' rush gauge by a small amount`   
 
 * `Imbues attacks with [element]*`   
 *`fire` `ice` `light` `dark` `lightning` `earth` `wind`   
@@ -192,7 +194,7 @@ _notes:_ Game uses "Hit counter"
       _buffCondition:_ In Front of Target   
 
 * `when HP is 100%`   
-      _buffCondition:_ HP is 100 ?
+      _buffCondition:_ HP is 100
 
 * `when hitcount is >00`   
       _buffCondition:_ Hit Count > 00   
@@ -209,14 +211,18 @@ _notes:_ Game uses "Hit counter"
 * `when [CHARACTER] is at short range`   
 
 * `after using [BATTLE SKILL]`   
+* `when using [BATTLE SKILL]`   
 * `when hit by [BATTLE SKILL]`  
 
 * `when attacking`   
 * `when casting symbology`  
 
+* `when using charge assault`   
+
 * `when stunned`   
+
 * `when [STATUSed]*`  
-*`curseed` `frozen` `paralyzed` `poisoned` `silenced`   
+*`cursed` `frozen` `paralyzed` `poisoned` `silenced`   
 
 
 #### META FIELD "all:" 
@@ -243,7 +249,7 @@ _notes:_ Game uses "Hit counter"
 #### META FIELD "shortEffects:"
 
 "shortEffects" is **optional** and allows you to condense a multi-part Talent or Rush description so that it is shorter and easier to read when viewed on the app or the Discord. **Standard meta fields for each unique buff must still be filled in as usual.** Note that when applicable, duration and party/self/enemy conditionals must be included in a shortEffects description.   
-For Talents, it is generally preferable to list unique buffs separately, but there will be times when doing so is not feasible.   
+For Talents, it is generally preferable to list unique buffs separately, but there will be times when doing so is not practical.   
 
 >>> AP cost -80% and symbology cast time -80% (Self)   
 

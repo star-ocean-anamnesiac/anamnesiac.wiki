@@ -18,7 +18,7 @@ Game is not consistent but seems to use "rate" more often.
 For simplicity and in order to minimize confusion, this style guide generally (but not always) follows in-game descriptions and conventions. Major changes or edits should not be made without discussion and consensus.  
 
 * We use **sentence letter case**. Only the first letter of the sentence and proper nouns (character and skill names) are capitalized, and a period/stop is not necessary:   
->>> Critical hit chance +50% and critical damage +30% when hitcount is >100     
+>>> Critical hit chance +50% and critical damage dealt +30% when hitcount is >100     
 
 * Primary stats are abbreviated as in-game: ATK, INT, DEF, HP, HIT, GRD
 
@@ -165,6 +165,8 @@ _buff:_ INT -> ATK, ATK -> INT
 
 * `Rush combo damage`   
       _meta:_ Rush Damage   
+* `Rush combo damage +00% when battle timer is >00s` ?
+
 * `Rush gauge quota`   
 * `[BATTLE SKILL] fills allies' rush gauge by a small amount`   
 
@@ -177,8 +179,11 @@ _buff:_ INT -> ATK, ATK -> INT
 
 * `Repel`   
 * `Taunt`   
+
 * `Hitcount timer +00 second(s)`   
 _notes:_ Game uses "Hit counter"   
+
+* `Hitcount starts at 00`   
  
 
 #### CONDITIONALS* 
@@ -195,6 +200,7 @@ _notes:_ Game uses "Hit counter"
 
 * `when HP is 100%`   
       _buffCondition:_ HP is 100
+* `when HP is under 00%` ?  
 
 * `when hitcount is >00`   
       _buffCondition:_ Hit Count > 00   
@@ -257,10 +263,12 @@ For Talents, it is generally preferable to list unique buffs separately, but the
 
 >>> No flinching when casting symbology (Self/40s) and AP recovery +50% (Party/30s)   
 
->>> DEF +30% (All Party/20s) and DEF -30% (Enemies/20s)   
+>>> DEF +30% (Party/20s) and DEF -30% (Enemies/20s)   
 
 >>> Critical hit chance +10%/+20%/+30% when hitcount is >100/>150/>200 (Party)   
 
 >>> Critical hit chance and critical damage dealt +20% when hitcount is >100 (Party)
+
+>>> ATK/INT +30%/60% when hitcount is >100/>250 (Attackers)    
 
 

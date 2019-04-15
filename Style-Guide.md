@@ -80,7 +80,7 @@ _buff:_ INT -> ATK, ATK -> INT
 *`Fire` `Ice` `Light` `Dark` `Lightning` `Earth` `Wind`   
       _buff:_ Fire Damage Reduction, Ice Damage Reduction, Light Damage Reduction, Dark Damage Reduction, Lightning Damage Reduction, Earth Damage Reduction, Wind Damage Reduction         
 
-* `Damage dealt +00% to [RACE]*`   
+* `Damage dealt to [RACE]* +00%`   
       *`beasts` `birds` `divinities` `dragons` `humanoids` `insects` `machines` `plants` `undead`   
       _buff:_ Damage To Beasts, Damage To Birds, Damage To Divinities, Damage To Dragons, Damage To Humans, Damage To Insects, Damage To Machines, Damage To Plants, Damage to Undead   
 

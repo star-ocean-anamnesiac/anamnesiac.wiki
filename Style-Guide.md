@@ -253,14 +253,14 @@ For Talents, it is generally preferable to list unique buffs separately, but the
 
 >>> AP cost -80% and symbology cast time -80% (Self)   
 
->>> Recovers 50% of max HP and ATK damage dealt +30% (All Party/20s)   
+>>> Recovers 50% of max HP and ATK damage dealt +30% (Party/20s)   
 
->>> No flinching when casting symbology (Self/40s) and AP recovery +50% (All Party/30s)   
+>>> No flinching when casting symbology (Self/40s) and AP recovery +50% (Party/30s)   
 
->>> DEF +30% (All Party/20s) and DEF -30% (All Enemies/20s)   
+>>> DEF +30% (All Party/20s) and DEF -30% (Enemies/20s)   
 
->>> Critical hit chance +10%/+20%/+30% when hitcount is >100/>150/>200 (All Party)   
+>>> Critical hit chance +10%/+20%/+30% when hitcount is >100/>150/>200 (Party)   
 
->>> Critical hit chance and critical damage dealt +20% when hitcount is >100 (All Party)
+>>> Critical hit chance and critical damage dealt +20% when hitcount is >100 (Party)
 
 

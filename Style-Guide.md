@@ -125,9 +125,9 @@ _buff:_ INT -> ATK, ATK -> INT
 `Absorbs 00% of damage dealt by skills as HP`   
       _notes:_ Also known as "lifesteal"   
 
-* `Recovers +00% of max HP`   
-`Recovers +00% of max HP every 00 seconds`   
-* `Recovers +00% HP every 00 second(s) during charge assault standby` 
+* `Recovers 00% of max HP`   
+`Recovers 00% of max HP every 00 seconds`   
+* `Recovers 00% HP every 00 second(s) during charge assault standby` 
 
 
 * `No flinching when taking damage of 00% of max HP or less`   

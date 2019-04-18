@@ -38,6 +38,9 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 
 * Note that the 'buff' meta field requires exact phrasing and letter case.   
 
+* When a **colon** ( : ) is used in a description, the sentence must be enclosed in quotation marks:
+>>> "Damage dealt +20% by YoRHa Arms: Two"   
+
 
 #### _WE USE:_   
 

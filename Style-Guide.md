@@ -172,6 +172,7 @@ _buff:_ INT -> ATK, ATK -> INT
 
 * `Rush gauge quota`   
 * `[BATTLE SKILL] fills allies' rush gauge by a small amount`   
+* `Rush gauge fills 00% every 00 second(s)`   
 
 * `Imbues attacks with [element]*`   
 *`fire` `ice` `light` `dark` `lightning` `earth` `wind`   

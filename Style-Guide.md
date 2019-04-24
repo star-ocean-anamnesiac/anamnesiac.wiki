@@ -167,12 +167,15 @@ _buff:_ INT -> ATK, ATK -> INT
       _note:_ Duration must be manually written out in Talent descriptions   
 
 * `Rush combo damage`   
+* `Rush combo damage +00% when battle timer is >00 seconds` ?
       _meta:_ Rush Damage   
-* `Rush combo damage +00% when battle timer is >00s` ?
+      _notes:_ Game uses "Rush combo damage" or "Rush mode damage"   
 
 * `Rush gauge quota`   
-* `[BATTLE SKILL] fills allies' rush gauge by a small amount`   
-* `Rush gauge fills 00% every 00 second(s)`   
+
+* `Rush gauge fills 00% every 00 second(s)`  
+* `Rush gauge fills 00% when using [BATTLE SKILL]`  
+* `Rush gauge fills by a small amount when using [BATTLE SKILL]` 
 
 * `Imbues attacks with [element]*`   
 *`fire` `ice` `light` `dark` `lightning` `earth` `wind`   

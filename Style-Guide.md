@@ -237,6 +237,9 @@ _notes:_ Game uses "Hit counter"
 * `when [STATUSed]*`  
 *`cursed` `frozen` `paralyzed` `poisoned` `silenced`   
 
+* `on perfect dodge`  
+      _notes:_ Games uses "when damage is nullified by evading"   
+
 
 #### META FIELD "all:" 
 

@@ -192,6 +192,7 @@ _notes:_ Game uses "Hit counter"
 
 * `Hitcount starts at 00`   
  
+* `[SKILL] effect increased to +00%`
 
 #### CONDITIONALS* 
 *The meta field 'buffCondition' does not require exact phrasing and letter case, but consistency is still helpful.    

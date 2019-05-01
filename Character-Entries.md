@@ -3,7 +3,7 @@ Characters are managed by editing the files [here](https://github.com/seiyria/an
 Refer to the [Style Guide](https://github.com/seiyria/anamnesiac/wiki/Style-Guide) for proper syntax of Talents/Skills/Rushes.
 
 ## Character Ratings
-`rating:` is not a required field to add a character to the database. If a character has not yet been rated, do not include it when creating new characters.
+`rating:` is not a required field to add a character to the database. If a character has not yet been rated, do not include it when creating new characters. Excluding this field will place the character in an Unranked category.
 ### GL Spreadsheet
 Use the Rating number listed on the individual Character tabs on the [GL spreadsheet](https://docs.google.com/spreadsheets/d/1hzup_bky57Xw4tHXTIED_eWC7GkHWt-YamKRpRxDoVg).
 

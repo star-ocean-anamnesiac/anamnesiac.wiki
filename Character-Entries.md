@@ -1,6 +1,7 @@
 
 ## GL Spreadsheet
 ? - Most Useful
+
 ? - Ideal in Most
 ? - Good in Most
 ? - Useful in Some

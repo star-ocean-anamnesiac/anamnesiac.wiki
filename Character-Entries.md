@@ -1,18 +1,11 @@
 
 ## Character Ratings
-To determine rating for a character, find where're they ranked on the spreadsheets and compare it to the lists below.
 ### GL Spreadsheet
-Most Useful = 10
-
-Ideal in Most = 8
-
-Good in Most = 4
-
-Useful in Some = 2
-
-Not Preferred = 1
+Use the Rating number listed on the individual Character tabs on the [GL spreadsheet](https://docs.google.com/spreadsheets/d/1hzup_bky57Xw4tHXTIED_eWC7GkHWt-YamKRpRxDoVg).
 
 ### JP Spreadsheet
+Use the Tier List on the [JP spreadsheet](https://docs.google.com/spreadsheets/d/1Pt8C20Zcu4yRCAFIJrKwG9I-agkrhpzi6W-DSKOorDM/) and compare against the scale below.
+
 OP = 11
 
 Best of best = 10

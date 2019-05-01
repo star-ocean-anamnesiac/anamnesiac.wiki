@@ -1,5 +1,6 @@
 
 ## Character Ratings
+To determine rating for a character, find where're they ranked on the spreadsheets and compare it to the lists below.
 ### GL Spreadsheet
 Most Useful = 10
 

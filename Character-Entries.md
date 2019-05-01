@@ -1,4 +1,5 @@
 
+
 ## GL Spreadsheet
 ? - Most Useful
 
@@ -26,16 +27,18 @@
 1 = Outclassed
 
 ## Anamnesiac Rating Names
-Best of the best
+11 - Meta-defining
 
-Preferred in most situations
+10 - Best of the best
 
-Preferred in specific situations
+8 - Preferred in most situations
 
-Good in specific situations
+6 - Preferred in specific situations
 
-Outclassed
+4 - Good in specific situations
 
-Ineffective
+2 - Outclassed
+
+1 - Ineffective
 
 Unranked

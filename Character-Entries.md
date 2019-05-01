@@ -1,30 +1,30 @@
 
 
 ## GL Spreadsheet
-10 - Most Useful
+Most Useful = 10
 
-8 - Ideal in Most
+Ideal in Most = 8
 
-4 - Good in Most
+Good in Most = 4
 
-2 - Useful in Some
+Useful in Some = 2
 
-1 - Not Preferred
+Not Preferred = 1
 
 ## JP Spreadsheet
-11 = OP
+OP = 11
 
-10 = Best of best
+Best of best = 10
 
-8 = Preferred in most
+Preferred in most = 8
 
-6 = Preferred in specific
+Preferred in specific = 6
 
-4 = Good in most
+Good in most = 4
 
-2 = Good in specific
+Good in specific = 2
 
-1 = Outclassed
+Outclassed = 1
 
 ## Anamnesiac Rating Names
 11 - Meta-defining

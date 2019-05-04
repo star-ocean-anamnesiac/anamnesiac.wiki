@@ -1,6 +1,6 @@
 There be dragons here. 
 
-**WIP!!!** Working on organization, in particular. Please don't hesitate to make suggestions for improvement.
+Please don't hesitate to make suggestions for improvement!
 
 ***
 
@@ -36,7 +36,7 @@ For simplicity and in order to minimize confusion, this style guide generally (b
 >>> INT +50% when hitcount is >100  
 >>> Damage taken -20% at short range   
 
-* Note that the 'buff' meta field requires exact phrasing and letter case.   
+* Note that 'buff' and 'element' meta fields require exact phrasing and letter case.   
 
 * When a **colon** ( : ) is used in a description, the sentence must be enclosed in quotation marks:
 >>> "Damage dealt +20% by YoRHa Arms: Two"   
@@ -163,6 +163,7 @@ _buff:_ INT -> ATK, ATK -> INT
 
 * `Nullifies status ailments`    
 * `Nullifies [STATUS]*` `Nullifies [STATUS]* for 00 seconds`    
+* `00% chance to nullify [STATUS]*`    
 *`curse` `freeze` `paralysis` `poison` `silence`   
       _note:_ Duration must be manually written out in Talent descriptions   
 
@@ -265,8 +266,8 @@ _notes:_ Game uses "Hit counter"
 
 #### META FIELD "shortEffects:"
 
-"shortEffects" is **optional** and allows you to condense a multi-part Talent or Rush description so that it is shorter and easier to read when viewed on the app or the Discord. **Standard meta fields for each unique buff must still be filled in as usual.** Note that when applicable, duration and party/self/enemy conditionals must be included in a shortEffects description.   
-For Talents, it is generally preferable to list unique buffs separately, but there will be times when doing so is not practical.   
+Use of "shortEffects" is **optional**. It allows you to condense a multi-part Talent or Rush description so that it is shorter and easier to read when viewed on the app or the Discord. **Standard meta fields for each unique buff must still be filled in as usual.** Note that when applicable, duration and party/self/enemy conditionals must be included in a shortEffects description.   
+For Talents, it is generally preferable to list unique buffs separately for clarity, but there will be times when this is not practical.   
 
 >>> AP cost -80% and symbology cast time -80% (Self)   
 
@@ -282,4 +283,20 @@ For Talents, it is generally preferable to list unique buffs separately, but the
 
 >>> ATK/INT +30%/60% when hitcount is >100/>250 (Attackers)    
 
+
+#### META FIELD "buffs:"   
+
+When a Talent or Rush features multiple buffs that share the same number value, the meta field can be written in a shorthand version:   
+
+*       - desc: ATK/INT/DEF/HIT/GRD +20% when hitcount is >100 
+          meta:
+            priority: 3
+            buffs:
+              - ATK
+              - INT
+              - DEF
+              - HIT
+              - GRD		
+            buffCondition: Hit Count > 100			 
+            buffValue: 20
 

@@ -1,4 +1,5 @@
 - [ ] faster menus
+- [ ] not taking 48 seconds to unfollow someone
 - [ ] # coins in the event screen so we don't have to constantly check the shop
 - [ ] the same redo button jp has
 - [ ] an interface for who is following us

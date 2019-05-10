@@ -16,3 +16,4 @@ jp features:
 - [ ] training mode
 - [ ] the same redo button jp has
 - [ ] sell 50 items like jp can
+- [ ] quick go from aug to level screens

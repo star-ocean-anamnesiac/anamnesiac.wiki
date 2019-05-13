@@ -1,4 +1,6 @@
-Characters are managed by editing the files [here](https://github.com/seiyria/anamnesiac/tree/master/src/assets/data/character).
+YMLs: https://github.com/seiyria/anamnesiac/tree/master/src/assets/data/character
+
+Images: https://github.com/seiyria/anamnesiac/tree/master/src/assets/characters
 
 Refer to the [Style Guide](https://github.com/seiyria/anamnesiac/wiki/Style-Guide) for proper syntax of Talents/Skills/Rushes.
 

@@ -1,26 +1,5 @@
 Welcome to the anamnesiac wiki!
 
+Be sure to check out the subpages.
 
-### Boss Guides
-YMLs: https://github.com/seiyria/anamnesiac/tree/master/src/assets/data/bossguides
-
-Images: https://github.com/seiyria/anamnesiac/tree/master/src/assets/bosses
-
-Aliases are added to the appropriate YML file for the boss. The below is an example:
-
-`  aliases:`
-
-`    - armaros`
-
-
-### Stamps
-YMLs: https://github.com/seiyria/anamnesiac/tree/master/src/assets/data/stamps
-
-Images: https://github.com/seiyria/anamnesiac/tree/master/src/assets/stamps
-
-Aliases are added to the appropriate YML file for the stamp. The below is an example:
-
-`  keywords:`
-
-`    - 2B enemy dispatched`
-
+For more information on contributing, go here: https://github.com/seiyria/anamnesiac/blob/master/CONTRIBUTING.md

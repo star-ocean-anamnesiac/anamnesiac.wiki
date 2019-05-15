@@ -8,6 +8,7 @@ new ideas/gl specific:
 - [ ] show when a combo is 100% so we know it reset
 - [ ] let us log on from multiple devices at once (not at the same time, but without having to transfer)
 - [ ] max draw gacha boxes for those who don't care to min-max. either stop when inventory is full, or make us clear out inventory afterwards.
+- [ ] SE Bridge on GL
 
 jp features:
 - [ ] 10x draw with tickets

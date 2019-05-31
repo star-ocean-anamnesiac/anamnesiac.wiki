@@ -5,6 +5,7 @@ new ideas/gl specific:
 - [ ] an interface for who is following us
 - [ ] single button to auto-sell all unlocked 1/2/3* weapons/accessories 
 - [ ] better semi-auto support - if I hit a button, give me 1-2s before the AI takes back over
+- [ ] more stamp slots
 - [ ] show when a combo is 100% so we know it reset
 - [ ] let us log on from multiple devices at once (not at the same time, but without having to transfer)
 - [ ] max draw gacha boxes for those who don't care to min-max. either stop when inventory is full, or make us clear out inventory afterwards.

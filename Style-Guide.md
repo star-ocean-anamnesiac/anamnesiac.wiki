@@ -6,10 +6,7 @@ Please don't hesitate to make suggestions for improvement!
 
 #### _To discuss and resolve:_  
 
-* `Movement rate` vs `Movement speed`  
-
-* `Evasion rate` (same as above)   
-Game is not consistent but seems to use "rate" more often.   
+* 
 
 
 ***
@@ -144,9 +141,9 @@ _buff:_ INT -> ATK, ATK -> INT
       _notes:_ Also known as "guts"   
 
 
-* `Movement rate`?   
+* `Movement speed`  
 
-* `Evasion rate` ?   
+* `Evasion speed` ?   
 * `Evasion distance` ?   
 
 * `Evasion possible during air attacks`   

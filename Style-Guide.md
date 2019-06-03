@@ -12,7 +12,7 @@ Please don't hesitate to make suggestions for improvement!
 ***
 ### THE STYLE GUIDE  
 
-For simplicity and in order to minimize confusion, this style guide generally (but not always) follows in-game descriptions and conventions. Major changes or edits should not be made without discussion and consensus.  
+For simplicity and in order to minimize confusion, this style guide generally (though not always) follows in-game descriptions and conventions. Major changes or edits should not be made without discussion and consensus.  
 
 * We use **sentence letter case**. Only the first letter of the sentence and proper nouns (character and skill names) are capitalized, and a period/stop is not necessary:   
 >>> Critical hit chance +50% and critical damage dealt +30% when hitcount is >100     
@@ -61,6 +61,7 @@ _buff:_ INT -> ATK, ATK -> INT
 * `ATK damage taken` `INT damage taken`   
       _buff:_ ATK Damage Taken Reduction, INT Damage Taken Reduction  
       _buff:_ Enemy ATK Damage Taken, Enemy INT Damage Taken    
+
 * `Damage dealt +00%`   
 `Damage dealt +00% by [BATTLE SKILL]`   
 `Damage dealt +00% when using charge assault`   

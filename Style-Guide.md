@@ -143,8 +143,8 @@ _buff:_ INT -> ATK, ATK -> INT
 
 * `Movement speed`  
 
-* `Evasion speed` ?   
-* `Evasion distance` ?   
+* `Evasion speed`  
+* `Evasion distance`   
 
 * `Evasion possible during air attacks`   
       _notes:_ Also known as "air dodge"   
@@ -152,6 +152,7 @@ _buff:_ INT -> ATK, ATK -> INT
 * `Nullifies charge assault critical damage penalty`   
 
 * `Cancel bonus starts at 150% when using charge assault`  
+* `Cancel bonus goes up 1 level every 0.5 seconds during charge assault standby`   
 
 * `Nullifies rush gauge reduction fields`   
 `Nullifies movement rate reduction fields`   
@@ -191,6 +192,9 @@ _notes:_ Game uses "Hit counter"
 * `Hitcount starts at 00`   
  
 * `[SKILL] effect increased to +00%`
+
+* `Able to heal over max HP`  
+* `Gains up to 10,000 HP over max HP`    
 
 #### CONDITIONALS* 
 *The meta field 'buffCondition' does not require exact phrasing and letter case, but consistency is still helpful.    

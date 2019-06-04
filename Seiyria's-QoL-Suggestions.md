@@ -10,6 +10,7 @@ new ideas/gl specific:
 - [ ] let us log on from multiple devices at once (not at the same time, but without having to transfer)
 - [ ] max draw gacha boxes for those who don't care to min-max. either stop when inventory is full, or make us clear out inventory afterwards.
 - [ ] SE Bridge on GL
+- [ ] Join all filters (filter out events, difficulties) - for example, if I only want to do X event, I can unselect all other events. And if I want to do m1 or m2, but not m3, I can unselect m3. Probably no reason to offer anything other than a m1/m2 switch, and a m3 switch per event.
 
 jp features:
 - [ ] 10x draw with tickets

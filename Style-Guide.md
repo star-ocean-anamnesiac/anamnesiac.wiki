@@ -73,6 +73,7 @@ _buff:_ INT -> ATK, ATK -> INT
       _buff:_ Enemy Damage Taken   
 
 * `Elemental damage dealt +00%`   
+      _buff:_ Elemental Damage
       _notes:_ Game uses "All element damage dealt" or "All elemental damage dealt"   
 * `[ElEMENT]* damage dealt +00%`   
 *`Fire` `Ice` `Light` `Dark` `Lightning` `Earth` `Wind`   
@@ -84,6 +85,7 @@ _buff:_ INT -> ATK, ATK -> INT
 * `Damage dealt to [RACE]* +00%`   
       *`beasts` `birds` `divinities` `dragons` `humanoids` `insects` `machines` `plants` `undead`   
       _buff:_ Damage To Beasts, Damage To Birds, Damage To Divinities, Damage To Dragons, Damage To Humans, Damage To Insects, Damage To Machines, Damage To Plants, Damage to Undead   
+      _notes:_ Racial buffs require an additional meta field; see META FIELD: "slayer:" at end of guide   
 
 * `Multiple target damage`   
       _buff:_ Multiple Target Damage   
@@ -302,3 +304,10 @@ When a Talent or Rush features multiple buffs that share the same number value, 
             buffCondition: Hit Count > 100			 
             buffValue: 20
 
+#### META FIELD "slayer:"  
+Indented to line up with _desc_ or _meta_:  
+   
+*         slayer: [RACE]* 
+          slayerPct: 00
+  
+             *`Beast` `Bird` `Divinity` `Dragon` `Human` `Insect` `Machine` `Plant` `Undead`   

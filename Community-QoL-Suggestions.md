@@ -21,6 +21,7 @@ jp features:
 - [ ] the same redo button jp has
 - [ ] sell 50 items like jp can
 - [ ] quick go from aug to level screens
+- [ ] trade up DSE mats
 
 misc:
 - [ ] better way to track buffs/debuffs (some self buffs have the same icon as other buffs)

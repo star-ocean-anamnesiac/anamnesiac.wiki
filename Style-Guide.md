@@ -194,7 +194,7 @@ _notes:_ Game uses "Hit counter"
 
 * `Hitcount starts at 00`   
  
-* `[SKILL] effect increased to +00%`
+* `Buff effect of [SKILL] increases to +00%`
 
 * `Able to heal over max HP`  
 * `Gains up to 10,000 HP over max HP`    
